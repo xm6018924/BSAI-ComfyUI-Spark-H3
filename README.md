@@ -45,8 +45,8 @@
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone https://github.com/xm6018924/BSAI-ComfyUI-Spark-H3.git ComfyUI-Spark-H3
-cd ComfyUI-Spark-H3
+git clone https://github.com/xm6018924/BSAI-ComfyUI-Spark-H3.git BSAI-ComfyUI-Spark-H3
+cd BSAI-ComfyUI-Spark-H3
 python install.py --skip-dependencies   # 自动读取本机算力并安装对应架构轮子
 ```
 
