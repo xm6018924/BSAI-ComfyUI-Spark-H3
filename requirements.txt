@@ -1,0 +1,7 @@
+# ComfyUI supplies torch, its matching Triton build, and safetensors.
+# Do not upgrade these core packages behind ComfyUI's dependency resolver.
+#
+# The full inference stack (diffusers / transformers / accelerate / ...) lives
+# in requirements-full.txt and is only needed when running Spark-H3 outside
+# ComfyUI.
+packaging>=24
